@@ -1,6 +1,6 @@
 {
-  "version": "1.1.31",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.31/OCRelay-Setup-1.1.31.exe",
-  "sha256": "52734685324ef1ff176c13e853a3199e3807bc7f077a5a5dcc2ce017822e27f7",
-  "notes": "OCRelay 1.1.31\n\nNEW STUDY: PEDIATRIC HIP US\n\n• Choose \"Pediatric Hip US\" in the Study list. It fills the alpha and beta angles for each hip, and the report's own \"(Normal …)\" text stays.\n• Coverage, bony rim, OTHER and the impression are left for you.\n• The review panel shows the Graf type the angles give for each hip, in red when a hip isn't Type 1 or it disagrees with the tech's. The Graf type is never written into the report."
+  "version": "1.1.32",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.32/OCRelay-Setup-1.1.32.exe",
+  "sha256": "41712b0931afc135a19ad3123d75fdda5855a5c5ee756967e9f5109731199575",
+  "notes": "OCRelay 1.1.32\n\nPEDIATRIC HIP US\n\n• The alpha and beta angles now go into the report as, for example, \"60 degrees\". The review boxes still show just the number.\n• If you type the unit yourself, it isn't doubled.\n\nPREVIEW\n\n• Preview now shows the values just as the fill writes them, including the OB fetal weight's percentile."
 }
