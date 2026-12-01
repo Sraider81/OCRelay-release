@@ -1,6 +1,6 @@
 {
-  "version": "1.1.30",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.30/OCRelay-Setup-1.1.30.exe",
-  "sha256": "f8cbd0752e87470598164084e4b5e0c69a23a23ccd6732f639df76f7af651ee3",
-  "notes": "OCRelay 1.1.30\n\nFIX: PICKING A STUDY NO LONGER STARTS A CAPTURE\n\n• The Study list sits over the Capture button, and picking a study there could start a capture by accident. A study is now picked when you let go of the mouse button over it.\n• The Capture button also ignores a click for half a second after a list closes, so double-clicking a study doesn't capture either.\n• Applies to every dropdown list. The capture hotkey works as before."
+  "version": "1.1.31",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.31/OCRelay-Setup-1.1.31.exe",
+  "sha256": "52734685324ef1ff176c13e853a3199e3807bc7f077a5a5dcc2ce017822e27f7",
+  "notes": "OCRelay 1.1.31\n\nNEW STUDY: PEDIATRIC HIP US\n\n• Choose \"Pediatric Hip US\" in the Study list. It fills the alpha and beta angles for each hip, and the report's own \"(Normal …)\" text stays.\n• Coverage, bony rim, OTHER and the impression are left for you.\n• The review panel shows the Graf type the angles give for each hip, in red when a hip isn't Type 1 or it disagrees with the tech's. The Graf type is never written into the report."
 }
