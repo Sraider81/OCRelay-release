@@ -1,6 +1,6 @@
 {
-  "version": "1.1.32",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.32/OCRelay-Setup-1.1.32.exe",
-  "sha256": "41712b0931afc135a19ad3123d75fdda5855a5c5ee756967e9f5109731199575",
-  "notes": "OCRelay 1.1.32\n\nPEDIATRIC HIP US\n\n• The alpha and beta angles now go into the report as, for example, \"60 degrees\". The review boxes still show just the number.\n• If you type the unit yourself, it isn't doubled.\n\nPREVIEW\n\n• Preview now shows the values just as the fill writes them, including the OB fetal weight's percentile."
+  "version": "1.1.33",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.33/OCRelay-Setup-1.1.33.exe",
+  "sha256": "cb646faf836b33583d360d7d6556e68329796e551ba9da6605ccd1fe451a27e2",
+  "notes": "OCRelay 1.1.33\n\nSIGN-IN THAT SAYS WHAT'S WRONG\n\n• If sign-in fails, OCRelay now says why: wrong email or password, email not confirmed, account blocked, or too many attempts.\n• A Caps Lock warning, and \"Show\" to check the password you typed.\n• ⚙ Settings → Account shows who's signed in, with a Sign out button for shared computers.\n\nCLEARER STATUS CHIPS\n\n• The chips read \"AI: Claude\", \"Signed in\" and \"Region saved\". Click a red chip to fix it, and hover over any chip to see what it means.\n\nVALUES REACH THEIR LINES\n\n• A value still goes in when a report line is worded a little differently from OCRelay's template, such as \"Rt\" for \"RIGHT\". OCRelay only does this when it's sure of the line."
 }
