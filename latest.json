@@ -1,6 +1,6 @@
 {
-  "version": "1.1.35",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.35/OCRelay-Setup-1.1.35.exe",
-  "sha256": "5961c653722bb79e18910c76a557224f079a74b8a46742eccd0a9d3296bf6fc3",
-  "notes": "OCRelay 1.1.35\n\nBUBBLE MODE: EVERY STUDY IN REACH\n\n• Scroll the mouse wheel to turn the Study ring through every study, and click one to pick it. Scrolling alone never changes your study.\n• \"All studies…\" opens the full Study list next to the bubble.\n• Touchpad scrolling is smoother in the bubble and in review panels."
+  "version": "1.1.36",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.36/OCRelay-Setup-1.1.36.exe",
+  "sha256": "f86ae6702611adeb9990d89a9e9f90f1883bd91b9a68470dfa31c94ae179668c",
+  "notes": "OCRelay 1.1.36\n\nNEW: VALUE CHECKS ABOVE CONFIRM\n\nShown in the review panel only, never written into the report.\n\n• Red when two values on the sheet can't both be right (ABI, coronary calcium total, cardiac MRI): usually a misread.\n• Amber guideline flags, each naming its source: ABI category per leg (ACC/AHA 2024), and for OB, amniotic fluid, EFW and AC percentiles, BPP score and a short cervix before 24 weeks."
 }
