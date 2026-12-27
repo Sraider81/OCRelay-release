@@ -1,6 +1,6 @@
 {
-  "version": "1.1.38",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.38/OCRelay-Setup-1.1.38.exe",
-  "sha256": "c9ba47e91afabc9b7518a8a189c1b7039ecce63d52912038c226ee0857033bfb",
-  "notes": "OCRelay 1.1.38\n\nFEWER MISSED LINES IN POWERSCRIBE, PICKLISTS KEPT\n\n• OCRelay now pastes just the value after each label. If PowerScribe doesn't accept that, it tries the whole line, then gives any missed line a second, slower try.\n• A line that still won't fill is left for you, with the rest of the report and its picklists untouched. The result card lists it with its value, and a single missed value is copied, ready for Ctrl+V.\n\nBUBBLE MODE SHOWS THE CURRENT STUDY\n\n• The Study button, the line under the ring, and hovering the closed bubble all show the current study.\n\nPELVIS REPORTS RECOGNISED\n\n• Opening a Pelvis US report in PowerScribe now switches OCRelay to Pelvis US. It used to read it as Venous Mapping.\n• The study is now taken from the report's EXAM line first, so words in the patient's history no longer pick the wrong study."
+  "version": "1.1.39",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.39/OCRelay-Setup-1.1.39.exe",
+  "sha256": "00738fab2801b9105952138c37ba0cbd6a10237436aa683e1975e32cdc99c7e4",
+  "notes": "OCRelay 1.1.39\n\nBUBBLE MODE: A CLEANER RING\n\n• The ring of actions is now one dark panel that matches the main window, with smooth edges over any screen.\n• Capture is larger and teal. Icons are coloured by what they do, and each button's name is shown once, under it. The Study button shows the current study.\n• The button you point at grows slightly. The ✕ in the middle turns red only when you point at it.\n• The ring slides out when it opens and folds back when you close it. Picking an action still closes it at once."
 }
