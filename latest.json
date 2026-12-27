@@ -1,6 +1,6 @@
 {
-  "version": "1.1.34",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.34/OCRelay-Setup-1.1.34.exe",
-  "sha256": "b794aa196624902ae1cd5d58b4d884553a6efd08f3790fcf01b6f9c88727bfc9",
-  "notes": "OCRelay 1.1.34\n\nNEW: BUBBLE MODE\n\n• Click ◎ in the title bar to shrink OCRelay to one small round button whose rim shows the status.\n• Click the bubble for a ring of buttons: Capture, New Region, Recall Last, Undo, Study, Preview, Settings and Full window. Double-click it to go back.\n• OCRelay always opens in the full window.\n\nEVERY STUDY IN THE LIST\n\n• The Study list now shows every study. You can switch this off in ⚙ Settings.\n\nLIGHTER ON YOUR COMPUTER\n\n• OCRelay checks PowerScribe often only while you're working in it, and its log no longer fills up with routine checks."
+  "version": "1.1.35",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.35/OCRelay-Setup-1.1.35.exe",
+  "sha256": "5961c653722bb79e18910c76a557224f079a74b8a46742eccd0a9d3296bf6fc3",
+  "notes": "OCRelay 1.1.35\n\nBUBBLE MODE: EVERY STUDY IN REACH\n\n• Scroll the mouse wheel to turn the Study ring through every study, and click one to pick it. Scrolling alone never changes your study.\n• \"All studies…\" opens the full Study list next to the bubble.\n• Touchpad scrolling is smoother in the bubble and in review panels."
 }
