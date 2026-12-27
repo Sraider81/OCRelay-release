@@ -1,6 +1,6 @@
 {
-  "version": "1.1.36",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.36/OCRelay-Setup-1.1.36.exe",
-  "sha256": "f86ae6702611adeb9990d89a9e9f90f1883bd91b9a68470dfa31c94ae179668c",
-  "notes": "OCRelay 1.1.36\n\nNEW: VALUE CHECKS ABOVE CONFIRM\n\nShown in the review panel only, never written into the report.\n\n• Red when two values on the sheet can't both be right (ABI, coronary calcium total, cardiac MRI): usually a misread.\n• Amber guideline flags, each naming its source: ABI category per leg (ACC/AHA 2024), and for OB, amniotic fluid, EFW and AC percentiles, BPP score and a short cervix before 24 weeks."
+  "version": "1.1.37",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.37/OCRelay-Setup-1.1.37.exe",
+  "sha256": "234713973517b39226bff9d254ae5139f2013cfcb7eb077e3a7202b08d3c51c1",
+  "notes": "OCRelay 1.1.37\n\nBUBBLE MODE: CHOOSE A STUDY'S TYPE\n\n• Picking a study that has types (LE/UE Arterial, OB, Abdominal, Venous Mapping, Renal US, US DVT) opens a small ring of its types, so you choose one yourself.\n• The current type is shown in green. Back returns to the study ring, and hovering shows each type's full name."
 }
