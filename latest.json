@@ -1,6 +1,6 @@
 {
-  "version": "1.1.37",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.37/OCRelay-Setup-1.1.37.exe",
-  "sha256": "234713973517b39226bff9d254ae5139f2013cfcb7eb077e3a7202b08d3c51c1",
-  "notes": "OCRelay 1.1.37\n\nBUBBLE MODE: CHOOSE A STUDY'S TYPE\n\n• Picking a study that has types (LE/UE Arterial, OB, Abdominal, Venous Mapping, Renal US, US DVT) opens a small ring of its types, so you choose one yourself.\n• The current type is shown in green. Back returns to the study ring, and hovering shows each type's full name."
+  "version": "1.1.38",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.38/OCRelay-Setup-1.1.38.exe",
+  "sha256": "c9ba47e91afabc9b7518a8a189c1b7039ecce63d52912038c226ee0857033bfb",
+  "notes": "OCRelay 1.1.38\n\nFEWER MISSED LINES IN POWERSCRIBE, PICKLISTS KEPT\n\n• OCRelay now pastes just the value after each label. If PowerScribe doesn't accept that, it tries the whole line, then gives any missed line a second, slower try.\n• A line that still won't fill is left for you, with the rest of the report and its picklists untouched. The result card lists it with its value, and a single missed value is copied, ready for Ctrl+V.\n\nBUBBLE MODE SHOWS THE CURRENT STUDY\n\n• The Study button, the line under the ring, and hovering the closed bubble all show the current study.\n\nPELVIS REPORTS RECOGNISED\n\n• Opening a Pelvis US report in PowerScribe now switches OCRelay to Pelvis US. It used to read it as Venous Mapping.\n• The study is now taken from the report's EXAM line first, so words in the patient's history no longer pick the wrong study."
 }
