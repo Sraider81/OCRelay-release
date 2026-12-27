@@ -1,6 +1,6 @@
 {
-  "version": "1.1.33",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.33/OCRelay-Setup-1.1.33.exe",
-  "sha256": "cb646faf836b33583d360d7d6556e68329796e551ba9da6605ccd1fe451a27e2",
-  "notes": "OCRelay 1.1.33\n\nSIGN-IN THAT SAYS WHAT'S WRONG\n\n• If sign-in fails, OCRelay now says why: wrong email or password, email not confirmed, account blocked, or too many attempts.\n• A Caps Lock warning, and \"Show\" to check the password you typed.\n• ⚙ Settings → Account shows who's signed in, with a Sign out button for shared computers.\n\nCLEARER STATUS CHIPS\n\n• The chips read \"AI: Claude\", \"Signed in\" and \"Region saved\". Click a red chip to fix it, and hover over any chip to see what it means.\n\nVALUES REACH THEIR LINES\n\n• A value still goes in when a report line is worded a little differently from OCRelay's template, such as \"Rt\" for \"RIGHT\". OCRelay only does this when it's sure of the line."
+  "version": "1.1.34",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.34/OCRelay-Setup-1.1.34.exe",
+  "sha256": "b794aa196624902ae1cd5d58b4d884553a6efd08f3790fcf01b6f9c88727bfc9",
+  "notes": "OCRelay 1.1.34\n\nNEW: BUBBLE MODE\n\n• Click ◎ in the title bar to shrink OCRelay to one small round button whose rim shows the status.\n• Click the bubble for a ring of buttons: Capture, New Region, Recall Last, Undo, Study, Preview, Settings and Full window. Double-click it to go back.\n• OCRelay always opens in the full window.\n\nEVERY STUDY IN THE LIST\n\n• The Study list now shows every study. You can switch this off in ⚙ Settings.\n\nLIGHTER ON YOUR COMPUTER\n\n• OCRelay checks PowerScribe often only while you're working in it, and its log no longer fills up with routine checks."
 }
