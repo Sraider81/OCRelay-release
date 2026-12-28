@@ -1,6 +1,6 @@
 {
-  "version": "1.1.39",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.39/OCRelay-Setup-1.1.39.exe",
-  "sha256": "00738fab2801b9105952138c37ba0cbd6a10237436aa683e1975e32cdc99c7e4",
-  "notes": "OCRelay 1.1.39\n\nBUBBLE MODE: A CLEANER RING\n\n• The ring of actions is now one dark panel that matches the main window, with smooth edges over any screen.\n• Capture is larger and teal. Icons are coloured by what they do, and each button's name is shown once, under it. The Study button shows the current study.\n• The button you point at grows slightly. The ✕ in the middle turns red only when you point at it.\n• The ring slides out when it opens and folds back when you close it. Picking an action still closes it at once."
+  "version": "1.1.40",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.40/OCRelay-Setup-1.1.40.exe",
+  "sha256": "2bf29930da2677be4f7bdde1cc1167023be605f39e5999c6a4618cde604011e9",
+  "notes": "OCRelay 1.1.40\n\nA MORE POLISHED LOOK\n\n• Sharper windows: crisp title-bar icons, rounded corners, and dark title bars on review panels and dialogs.\n• Values glow teal as the AI reads them; a soft light moves through the fields still waiting.\n• Cleaner review panels: proper drop-down arrows (“—” when empty), every other row shaded, numbers lined up, and the study named in the header.\n• Capture › Read › Fill ticks off each step; after a clean fill the result card glows and Capture shows “✓ Filled”.\n\nDIM MODE\n\n• New in ⚙ Settings → Appearance: a darker, softer look for reading rooms.\n\nFIXES\n\n• The result card no longer hides Recall Last and the shortcut hint, and always shows its count."
 }
