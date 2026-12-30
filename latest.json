@@ -1,6 +1,6 @@
 {
-  "version": "1.1.41",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.41/OCRelay-Setup-1.1.41.exe",
-  "sha256": "a83fd106ae32d251ed7893ffaaea009d76e14f3acdb1a42a07ce9b3dd3a8963f",
-  "notes": "Stops OCRelay and Summula pasting into PowerScribe at the same moment (history text such as \"abdominal pain\" could land on report lines); a fill now stops and says so if anything else edits the report while it runs. Pelvis US no longer writes history, symptoms or tech notes as findings. Logs and problem reports no longer hold report text or finding sentences."
+  "version": "1.1.42",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.42/OCRelay-Setup-1.1.42.exe",
+  "sha256": "226648b80ab8ca27926d8c8c28b6e99c48e25ed2f2d6a5d0968e783820a9d76d",
+  "notes": "Fixes fills stopping after the first line or two with \"another program replaced the clipboard\": when the clipboard changes before a paste, OCRelay now puts its value back and carries on, stopping only if it keeps being replaced. It still never pastes another program's text, and the card names the clipboard as the cause."
 }
