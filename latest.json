@@ -1,6 +1,6 @@
 {
-  "version": "1.1.43",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.43/OCRelay-Setup-1.1.43.exe",
-  "sha256": "357c08d1dba14f39b936f547c682acc14f2cddfaee963c93d9a1607d9817eeeb",
-  "notes": "Undo only works on the report OCRelay just filled; OCRelay finds the real PowerScribe window; a fill that hits an error keeps what landed; the report is read from the window, not the clipboard; pelvis findings next to history are kept and flagged; Recall Last warns about older captures."
+  "version": "1.1.44",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.44/OCRelay-Setup-1.1.44.exe",
+  "sha256": "730d526b6fe74c0b9d5e2975c1db28232892040fb76d656defe736d4efb9d051",
+  "notes": "OCRelay asks before filling a report that changed since the capture; Undo works reliably after a whole-report paste; the scan history keeps 90 days without finding sentences; the ABI cross-check needs both arm pressures."
 }
