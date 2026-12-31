@@ -1,6 +1,6 @@
 {
-  "version": "1.1.44",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.44/OCRelay-Setup-1.1.44.exe",
-  "sha256": "730d526b6fe74c0b9d5e2975c1db28232892040fb76d656defe736d4efb9d051",
-  "notes": "OCRelay asks before filling a report that changed since the capture; Undo works reliably after a whole-report paste; the scan history keeps 90 days without finding sentences; the ABI cross-check needs both arm pressures."
+  "version": "1.1.45",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.45/OCRelay-Setup-1.1.45.exe",
+  "sha256": "51dd24fef533f19f9507f6731a66a1a276ff1e4cef8a8ee8de998ca96f56e343",
+  "notes": "Hover over Capture to see where it will photograph; a tidier, folding Settings panel; a capture box drawn for other monitors is no longer used; sign-in stored encrypted; old update installers cleared from Temp."
 }
