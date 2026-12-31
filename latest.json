@@ -1,6 +1,6 @@
 {
-  "version": "1.1.42",
-  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.42/OCRelay-Setup-1.1.42.exe",
-  "sha256": "226648b80ab8ca27926d8c8c28b6e99c48e25ed2f2d6a5d0968e783820a9d76d",
-  "notes": "Fixes fills stopping after the first line or two with \"another program replaced the clipboard\": when the clipboard changes before a paste, OCRelay now puts its value back and carries on, stopping only if it keeps being replaced. It still never pastes another program's text, and the card names the clipboard as the cause."
+  "version": "1.1.43",
+  "url": "https://github.com/Sraider81/OCRelay-release/releases/download/v1.1.43/OCRelay-Setup-1.1.43.exe",
+  "sha256": "357c08d1dba14f39b936f547c682acc14f2cddfaee963c93d9a1607d9817eeeb",
+  "notes": "Undo only works on the report OCRelay just filled; OCRelay finds the real PowerScribe window; a fill that hits an error keeps what landed; the report is read from the window, not the clipboard; pelvis findings next to history are kept and flagged; Recall Last warns about older captures."
 }
